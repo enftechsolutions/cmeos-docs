@@ -13,14 +13,16 @@ Configura as regras de rastreabilidade e movimentação de instrumentais entre *
 ### Como Utilizar
 
 1. Acesse **Configurações > Regras Operacionais**.
-1. Escolha entre as duas opções:
+1. Em **Composição Flexível (Pool de Instrumentais)**, a tela informa que todas as caixas e kits operam por receita lógica, com leitura individual de QR Code, histórico N:M por pinça e painel de divergências.
+1. Use a chave **Bloquear transferência de pinças entre caixas**:
 
-| Opção | O que significa |
+| Estado da chave | O que significa |
 | --- | --- |
-| **Transferência Livre** | Uma peça pode passar de uma caixa para outra, com motivo registrado e transferência auditada |
-| **Transferência Bloqueada** | O sistema impede a transferência de pinças entre caixas |
+| **Desativado (padrão), Transferência Livre** | Permite transferir automaticamente uma pinça vinculada a outra caixa parada ou em preparo, desde que ela não esteja em ciclo ativo |
+| **Ativado, Transferência Bloqueada** | O sistema impede a transferência de pinças entre caixas |
 
-3. Salve. Ao salvar, o sistema informa a configuração aplicada e quantas peças já vinculadas a caixas foram integradas ao Pool.
+4. Clique em **Salvar Configuração**. O sistema informa quantas peças já vinculadas a caixas foram integradas ao Pool.
+
 
 ---
 

@@ -14,6 +14,8 @@ Cadastra todos os locais que **enviam ou recebem materiais da CME**, como Centro
 
 **1. Consultar.** A lista mostra **Código**, **Nome do Setor** e **Ações**. Busque por nome ou código.
 
+**1b. Setores de sistema.** Vêm cadastrados e marcados como **Sistema**: **CME**, **Centro Cirúrgico** e **OPME**. Os demais (por exemplo, UTI Adulto e UTI Infantil) são personalizados.
+
 **2. Filtrar.** Os filtros **Fixos** e **Personalizados** separam os setores do sistema dos criados pelo hospital. **Limpar filtros** zera a seleção.
 
 **3. Criar.** Clique em **Novo Setor**. Basta informar o nome. O sistema gera o código.

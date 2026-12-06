@@ -24,6 +24,8 @@ Depois que o setor entrega material sujo e ganha **crédito de troca** em [Regis
 
 ### Devolução de Material (Baixa de Saldo)
 
+No menu, acesse **Registrar Saída**, que abre a baixa de saldo dos protocolos de troca direta. A entrega de material estéril é aberta pelo botão **Entregar / Baixar** das trocas pendentes em **Registro Geral de Movimentações**.
+
 Para protocolos identificados pelo código do protocolo (por exemplo, TD-12345):
 
 1. Informe o código em **Localizar Protocolo**.

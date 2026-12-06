@@ -12,6 +12,8 @@ Painel do Expurgo para **receber a devolução física** dos materiais que saír
 
 ### Como Utilizar
 
+No menu, acesse **Expurgo > Devolução de Materiais**.
+
 **1. Ver o resumo.** O topo mostra **Pedidos em Aberto** (aguardando devolução física), **Volumes a Retornar** (itens e caixas fora da CME), **Setores em Posse** e **Cirúrgico / Urgências**.
 
 **2. Filtrar.** Alterne entre **Todos**, **Setorial** e **Centro Cirúrgico**. Use a busca textual (paciente, setor, material, código ou serial) e **Mais filtros de busca**: setor em posse, prioridade (**Apenas Urgências**, **Cirúrgicas**) e período.

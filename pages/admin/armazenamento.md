@@ -12,9 +12,9 @@ Monitora o **consumo de armazenamento em nuvem** da instituição (fotos de prep
 
 ### Como Utilizar
 
-1. Acesse **Armazenamento**. A tela carrega o consumo atual.
+1. Acesse **Armazenamento**. A tela mostra duas medidas do plano: **Espaço em Disco** (por exemplo, 0,01 GB de 3,00 GB) e **Contagem de Arquivos** (por exemplo, 104 de 15.000), cada uma com o percentual utilizado.
 1. No **Console de Manutenção por Período**, informe **Data Inicial** e **Data Final**.
-1. O **Resumo da Seleção** mostra a quantidade de arquivos encontrados e o **Espaço Estimado**.
+1. Clique em **Calcular Seleção**. O **Resumo da Seleção** mostra a quantidade de arquivos encontrados e o **Espaço Estimado**.
 1. Clique em **Baixar Backup (ZIP)**. O navegador baixa e compacta os arquivos. O nome do arquivo segue o padrão `CME-OS-Backup-AAAA-MM-DD-to-AAAA-MM-DD.zip`.
 
 ---

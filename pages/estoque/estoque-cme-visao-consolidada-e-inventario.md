@@ -6,7 +6,7 @@ description: Gestão de patrimônio, materiais estéreis, rastreabilidade indivi
 
 ### Finalidade da Tela
 
-Tela central de gestão patrimonial da CME. Reúne **patrimônio, materiais estéreis, rastreabilidade individual e controle de validades**. Está organizada em abas: **Estoque e Materiais**, **Controle de Validade**, **Itens Emprestados** e **Relatórios**, além do **Dashboard e Indicadores CME**.
+Tela central de gestão patrimonial da CME. Reúne **patrimônio, materiais estéreis, rastreabilidade individual e controle de validades**. No topo ficam os botões **Estoque dos Setores**, **Transferir Materiais** e **Registrar Baixa**. As abas são **Estoque e Materiais**, **Controle de Validade**, **Itens Emprestados**, **Dashboard e Indicadores CME** e **Exportar Relatórios**, e cada aba mostra a quantidade de itens entre parênteses.
 
 ---
 
@@ -33,7 +33,7 @@ Tela central de gestão patrimonial da CME. Reúne **patrimônio, materiais est�
 
 **7. Itens Emprestados.** Lista os **materiais da CME em posse de outros setores**, com **Solicitar Recolha / Encaminhar para Reprocessamento**.
 
-**8. Transferir propriedade.** É possível transferir a propriedade de materiais estéreis prontos para um setor. É obrigatório informar uma **observação justificativa**. Só itens estéreis prontos podem ser transferidos, e o mesmo material não pode aparecer em duas linhas.
+**8. Transferir materiais.** O botão **Transferir Materiais** abre a janela **Transferência de Estoque** (acesso de gestor). Escolha o **Setor de Origem** (por padrão, a CME) e o **Setor de Destino**. Alterne entre **Por Quantidade** e **Itens Selecionados**. Em **Materiais a Transferir**, escolha os materiais disponíveis (use **Adicionar outro material** para mais linhas) e preencha a **Observação Justificativa**, obrigatória. Confirme em **Confirmar Transferência**. Só itens estéreis prontos podem ser transferidos, e o mesmo material não pode aparecer em duas linhas.
 
 **9. Exportar.** Gere relatórios em **PDF** ou **CSV** de estoque e de validades.
 
@@ -53,4 +53,4 @@ Tela central de gestão patrimonial da CME. Reúne **patrimônio, materiais est�
 
 ### Como Essa Tela Impacta o Restante do Sistema
 
-A tela consulta o saldo e alimenta as exportações. **Encaminhar para Reprocessamento** envia o item ao fluxo de limpeza. **Transferir propriedade** muda o setor proprietário do material, com histórico.
+A tela consulta o saldo e alimenta as exportações. **Encaminhar para Reprocessamento** envia o item ao fluxo de limpeza. **Transferir Materiais** muda o setor proprietário do material, com histórico.

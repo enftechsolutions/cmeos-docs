@@ -43,7 +43,7 @@ O **Pool** é o conjunto de peças de composição que **não estão acopladas a
 | **Acopladas em Caixas** | Peças já vinculadas a uma caixa |
 | **Manutenção / Baixadas** | Peças em conserto ou retiradas |
 
-Use **Cadastrar Lote no Pool** para bipar várias peças de uma vez. As peças são agrupadas por modelo e mostram lote, QR Code e status.
+Os filtros do Pool são **Todas**, **Disponíveis**, **Em Caixas / Kits**, **Manutenção / Retorno** e **Retiradas**. Use **Cadastrar Lote no Pool** para bipar várias peças de uma vez. As peças são agrupadas por modelo e mostram lote, QR Code e status.
 
 > [!IMPORTANT] Peças do Pool **não aparecem nas filas operacionais** (Expurgo, Preparo, Esterilização). O Pool serve de referência e rastreabilidade. Se você bipar uma peça do Pool no Preparo, o sistema avisa para abrir primeiro a caixa ou o kit e vincular a peça por lá.
 

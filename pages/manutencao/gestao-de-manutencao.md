@@ -18,6 +18,8 @@ Controla o material avariado: **triagem técnica da CME**, manutenção externa 
 
 **2. Buscar e filtrar.** Pesquise por material, serial, motivo ou fornecedor. Filtre por setor proprietário.
 
+**2b. Escolher a aba.** **Triagem Técnica CME** (aguardando diagnóstico), **Em Manutenção Externa** (com fornecedor) e **Histórico & Laudos Concluídos**. O número de cada aba aparece entre parênteses.
+
 **3. Tratar um material.** Em **Aguardando Triagem Técnica**, escolha uma ação:
 
 | Ação | Quando usar | Resultado |

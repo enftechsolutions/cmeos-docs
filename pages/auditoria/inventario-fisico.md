@@ -20,6 +20,8 @@ Faz a **auditoria contínua do Arsenal CME e dos estoques setoriais** (RDC 15 / 
 | **Estoque Setorial (Unidade Satélite)** | Estoque de um setor assistencial |
 | **CME, Expurgo (Área Suja)** | Área suja da CME |
 
+Informe, se quiser, a **Prateleira / Sublocalização** (opcional) e clique em **Carregar Acervo e Iniciar Bipagem**. A aba de histórico mostra a quantidade de inventários entre parênteses.
+
 **2. Conferir.** Bipe os itens. Cada item lido é marcado como conferido. O sistema bloqueia a leitura repetida.
 
 **3. Tratar intrusos.** Se um item pertence a outro local, aparece **Intruso detectado**. Reconcilie a posse para o local auditado ou registre a ocorrência.

@@ -12,6 +12,8 @@ Registra a **coleta de materiais sujos nos setores** e o transporte até o Expur
 
 ### Como Utilizar
 
+No menu, acesse **Expurgo > Rota de Coleta**.
+
 **1. Escolher o setor.** Selecione primeiro o setor onde a coleta acontece. Trocar de setor esvazia o carrinho de coleta.
 
 **2. Adicionar materiais.** Bipe o QR Code ou selecione um modelo do estoque do setor e informe a quantidade. O sistema recusa material já no carrinho, material que consta em outro setor e material que já está na CME ou em trânsito. A quantidade manual não pode passar do saldo do setor.

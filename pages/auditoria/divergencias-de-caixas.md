@@ -14,7 +14,7 @@ Painel de **reconciliação da Enfermagem**. Reúne as ocorrências geradas nas 
 
 **1. Ver o resumo.** Os indicadores mostram **Ocorrências Abertas**, **Reapareceu (Aguard. Ciência)**, **Concluídas com Ciência** e **Encerradas como Extravio**.
 
-**2. Filtrar e percorrer.** A tabela traz **Caixa / Kit**, **Etapa / Detecção**, **Peças / Divergência**, **Status**, **Data / Reconciliação** e **Ações**, com paginação.
+**2. Filtrar e percorrer.** Os filtros são **Todas**, **Reapareceu, Aguardando Ciência**, **Abertas**, **Concluídas** e **Extravio**. A tabela traz **Caixa / Kit**, **Etapa / Detecção**, **Peças / Divergência**, **Status**, **Data / Reconciliação** e **Ações**, com paginação.
 
 **3. Tratar uma ocorrência.** Escolha a ação na linha:
 

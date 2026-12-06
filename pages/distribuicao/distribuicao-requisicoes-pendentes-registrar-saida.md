@@ -1,6 +1,6 @@
 ---
 title: 'Distribuição: Requisições Pendentes (Registrar Saída)'
-description: Fila de atendimento da CME para requisições setoriais, urgências e trocas pendentes.
+description: Fila de atendimento da CME para requisições setoriais, urgências e trocas pendentes. No menu: Distribuição, Registro Geral de Movimentações.
 ---
 ## Distribuição: Registro Geral de Movimentações e Fila de Atendimento
 

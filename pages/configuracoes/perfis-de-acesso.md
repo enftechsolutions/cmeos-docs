@@ -14,6 +14,8 @@ Controla **quais telas cada perfil enxerga e o que pode fazer nelas**. Cada usu�
 
 **1. Consultar a lista.** A tela **Perfis de Acesso** lista os perfis do hospital. Use o campo **Buscar perfil** para localizar um.
 
+**1b. Ler os cartões.** Cada perfil aparece como um cartão com a etiqueta **Local** (criado pelo hospital) ou **Global** (gabarito do sistema), a descrição, o número de usuários que o usam e a quantidade de **módulos visíveis**. O botão é **Editar** nos perfis locais e **Editar gabarito** nos globais.
+
 **2. Perfis globais.** Perfis marcados como **globais** são **gabaritos fixos do sistema**. Eles não podem ser editados. Para adaptar um deles, use **Duplicar para customizar** na lista.
 
 **3. Criar um perfil.** Clique em **Novo Perfil de Acesso** e preencha:
