@@ -32,7 +32,7 @@ Ao confirmar o lote nesse modo:
 
 Utilizado quando os materiais entram na CME para processamento **sem gerar crédito de retirada**. Casos de uso: materiais enviados por cortesia, itens de uso único sendo devolvidos para descarte controlado, ou qualquer situação em que o setor não irá retirar materiais em troca.
 
-Nesse modo, o sistema registra a entrada, move os itens para o status de aguardando limpeza, mas **não gera código de troca nem débito no registro da Troca Direta**.
+Nesse modo, o sistema registra a entrada e move os itens para o status de aguardando limpeza, mas **não gera crédito de troca**: o setor não retira um material equivalente da CME. Mesmo assim, o sistema **gera um código de 6 dígitos** (a "senha de retirada", com **Copiar** e **Imprimir**) para o setor retirar de volta **o mesmo item** quando ele estiver estéril. A janela de sucesso, na versão 1.4.0, ainda mostra o texto "Troca Registrada com Sucesso / O crédito para a troca direta foi gerado", mas o crédito não é gerado nesse modo.
 
 > [!NOTE] Mesmo no modo Entrada Simples, é criado um registro interno de `TrocaDireta` com tipo `ENTRADA_SIMPLES` para fins de rastreabilidade e auditoria. A diferença é que o saldo devedor não é gerado para o setor.
 
@@ -117,6 +117,7 @@ Ao confirmar:
 - Uma transação atômica é executada no servidor
 - Cada item tem seu status alterado para **AGUARDANDO\_LIMPEZA** e sua localização registrada como "Expurgo"
 - Um registro de `Movimentacao` é criado para cada peça com o tipo da operação e os dados do portador
+- Se a troca for 1:1 e a CME não tiver o material equivalente limpo, o sistema avisa **Estoque insuficiente na CME para troca deste item** e não adiciona o item
 - Se for Troca Direta: o saldo devedor é criado no registro da `TrocaDireta`, a propriedade passa para a CME, e o **modal com o código de 6 dígitos** é exibido automaticamente
 - A bandeja é esvaziada e fica pronta para o próximo lote
 - O item processado aparece na seção **"Últimos Processados"** na parte inferior da tela (mostra os 3 últimos lotes da sessão atual)

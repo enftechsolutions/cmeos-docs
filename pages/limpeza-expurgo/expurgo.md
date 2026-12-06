@@ -24,6 +24,12 @@ O Painel de Expurgo é o centro de comando da etapa de higienização inicial. E
 
 **6. Validar ou Forçar Finalização** Ciclos em `AGUARDANDO_VALIDACAO` exibem um botão vermelho "Validar Ciclo" que redireciona para o formulário de validação. Administradores e Responsáveis CME podem usar "Forçar Finalização" para interromper o timer de um ciclo em andamento.
 
+**7. Conferir as peças de uma caixa.** Caixas e bandejas mostram o selo **Caixa Completa** ou **Caixa Incompleta**. Use **Conferir Peças** (ou **Conferir Peças (Incompleta)**) para abrir a [Conferência Guiada de Peças](/materiais/conferencia-guiada-de-pecas) e bipar o conteúdo. **Ver Composição da Caixa** mostra a receita sem alterar a conferência.
+
+**8. Ciclo de teste.** **Iniciar Ciclo Teste (Sem Carga)** inicia um ciclo técnico na máquina sem materiais, para testes do equipamento. O sistema pede confirmação.
+
+**9. Receber material sujo.** O botão **Devolução de Materiais** leva ao recebimento de material no Expurgo. Para coletas nos setores, veja [Rota de Coleta](/limpeza-expurgo/rota-de-coleta).
+
 ---
 
 ### Descrição dos Campos e Elementos
@@ -36,7 +42,7 @@ O Painel de Expurgo é o centro de comando da etapa de higienização inicial. E
 | **Card de Equipamento** | Representa cada máquina cadastrada (Lavadora, Termodesinfectora, Ultrassônica) com seu nome, marca e dropdown de tipo de ciclo |
 | **Dropdown "Ciclo de Lavagem"** | Lista os tipos de ciclo configurados para aquele equipamento. Destacado em vermelho se nenhum ciclo foi selecionado com itens marcados |
 | **Timer (CicloTimer)** | Barra de progresso com contagem regressiva. Duração definida pelo `tempoCicloDefault` do equipamento |
-| **Botão "Receber Material"** | Atalho para a tela de Recebimento no Expurgo |
+| **Botão "Devolução de Materiais"** | Atalho para o recebimento de material no Expurgo |
 | **Botão "Ciclos Ativos"** | Navega para a tela dedicada ao monitoramento detalhado de todos os ciclos |
 | **Ícone de Histórico (⏱)** | Em cada equipamento, abre o modal de Auditoria (timeline de eventos daquele equipamento) |
 

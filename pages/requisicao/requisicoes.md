@@ -33,7 +33,18 @@ Se você for Operador ou Administrador, o campo **"Identificação do Solicitant
 
 ---
 
-**3. Preencher os Dados do Paciente**
+**3. Escolher a modalidade de atendimento**
+
+| Modalidade | Quando usar | Validade |
+| --- | --- | --- |
+| **Atendimento Imediato** | Uso a curto prazo | Expira automaticamente **24 horas** depois, se a CME não atender |
+| **Solicitação Agendada** | Programação antecipada. Informe **Data e Horário do Agendamento** (precisam ser futuros) | Expira **24 horas após o horário agendado** |
+
+> [!NOTE] Requisição agendada permanece ativa até vencer. A CME pode atendê-la antes ou no horário.
+
+---
+
+**4. Preencher os Dados do Paciente**
 
 Esta seção aparece para a maioria dos setores e é opcional. Preencha se o material será usado em um paciente específico:
 
@@ -47,7 +58,7 @@ Esta seção aparece para a maioria dos setores e é opcional. Preencha se o mat
 
 ---
 
-**4. Adicionar os Materiais**
+**5. Adicionar os Materiais**
 
 Na seção **"Materiais Solicitados"**, selecione o material pelo nome e defina a quantidade. É possível adicionar múltiplos materiais em um único pedido.
 
@@ -55,9 +66,9 @@ Na seção **"Materiais Solicitados"**, selecione o material pelo nome e defina 
 
 ---
 
-**5. Gerar o Código**
+**6. Gerar o Código**
 
-Clique no botão **"GERAR CÓDIGO"**. Em caso de sucesso, o sistema exibe uma tela com o código de 6 dígitos em destaque.
+Clique em **Gerar Código**. Em caso de sucesso, o sistema exibe a tela **Solicitação Registrada!** com o código em destaque. Use **Nova Solicitação** para criar outra.
 
 > [!IMPORTANT] Dirija-se à CME e informe o código ao atendente. Sem ele, o pedido não pode ser atendido. O código é válido enquanto a requisição estiver com status **Pendente**.
 

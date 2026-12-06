@@ -24,6 +24,19 @@ O Painel de Esterilização gerencia o carregamento de **autoclaves** com materi
 
 ---
 
+**6. Ciclos de teste sem carga.** Cada autoclave permite iniciar um ciclo sem materiais:
+
+| Ciclo | Uso |
+| --- | --- |
+| **Ciclo Bowie-Dick** | Teste de penetração de vapor com a câmara vazia (apenas pacote de teste). O resultado químico deve ser validado ao término |
+| **Ciclo de Teste de Equipamento** | Ciclo técnico sem carga física |
+
+A tela mostra o aviso **Teste Bowie-Dick pendente (a cada 24h)** quando o teste do dia ainda não foi feito.
+
+**7. Limite de reprocessamento.** Volumes que atingiram o limite de ciclos aparecem como **Limite Atingido (n/limite)** e ficam bloqueados para novos ciclos.
+
+**8. Descarregar a autoclave.** Quando o ciclo termina, use **Descarregar** e confirme que os materiais foram retirados. A autoclave volta a ficar disponível e o lote segue para validação.
+
 ### Descrição dos Campos e Elementos
 
 | Elemento | Descrição |

@@ -1,6 +1,6 @@
 ---
 title: Meus Pedidos
-description: Materiais enviados para reprocessamento fora do hospital.
+description: Acompanhamento das requisições de material, requisições do Centro Cirúrgico e trocas diretas do setor.
 ---
 # Meus Pedidos & Trocas
 
@@ -10,7 +10,9 @@ Esta tela é o **painel de acompanhamento pessoal** do usuário. Ela reúne em u
 
 Ao contrário das telas operacionais da CME, esta tela é voltada para **quem solicita** — enfermeiros, técnicos e outros profissionais dos setores hospitalares. Ela permite verificar o status de um pedido, consultar o código de validação de uma requisição ainda pendente e acompanhar o histórico completo de movimentação de cada item solicitado.
 
-A tela está organizada em duas abas:
+> [!NOTE] **Atualização.** A tela hoje tem três abas: **Setorial**, **Centro Cirúrgico** e **Trocas Diretas**. Há busca geral (código, solicitante, paciente, setor ou item), filtros de setor, status e período, botões **Expandir todos** e **Recolher todos**, e exportação em **PDF** da ficha da requisição e do protocolo de troca. Pedidos urgentes recebem o selo **URG**. Os status são **Em Aberto**, **Aguardando Retirada**, **Entregue / Em Uso**, **Finalizado / Quitado** e **Cancelado**. A aba de Centro Cirúrgico lista as requisições feitas pelas salas.
+
+A descrição a seguir segue o modelo de duas abas original:
 
 - **Requisições** — pedidos de materiais estéreis gerados pela tela Nova Requisição
 - **Trocas Diretas** — registros de empréstimos onde o setor recebe materiais da CME com obrigação de devolução (saldo devedor)

@@ -29,7 +29,7 @@ Registrar a **saída definitiva** de materiais externos que estavam sob custódi
 | Materiais Disponíveis | Lista de itens com status `AGUARDANDO_BAIXA` daquela empresa. Exibe nome, lote e saldo |
 | Itens na Saída (Carrinho) | Itens selecionados para devolução, com campo de quantidade editável |
 | Observações da Saída | Campo de texto livre (ex.: dados do motorista, referência de nota fiscal) |
-| Comprovante / Protocolo | Upload de imagem (foto câmera ou arquivo). Armazenado como base64 |
+| Comprovante / Protocolo | Upload de imagem (foto câmera ou arquivo). Guardado no armazenamento em nuvem |
 
 > [!NOTE] A seleção de empresa atualiza automaticamente a lista de pendentes — apenas itens com status `AGUARDANDO_BAIXA` aparecem. Se não houver itens, uma mensagem informativa é exibida.
 

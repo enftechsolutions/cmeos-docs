@@ -36,6 +36,19 @@ O formulário de "Liberação de Carga" conclui oficialmente o ciclo de esterili
 
 ---
 
+**Quando a carga é reprovada.** Ao escolher **Reprovado (falha no ciclo / carga não conforme)**, o sistema pede:
+
+| Informação | Descrição |
+| --- | --- |
+| **Motivo da Não Conformidade** | Escolha uma causa: temperatura mínima não atingida, temperatura máxima excedida, pressão inadequada ou falha de vácuo, falha no integrador químico, falha no indicador biológico, tempo de exposição insuficiente, falha mecânica ou interrupção de ciclo, pacote úmido ou umidade residual. Ou descreva o motivo |
+| **Destino do Material para Retrabalho** | **Expurgo** (limpeza completa necessária), **Preparo** (reinspeção e reembalagem) ou **Fila da Autoclave** (reesterilização direta) |
+
+Depois de registrar, a tela mostra os **Materiais Afetados** e o botão para seguir ao destino escolhido (**Ir para Expurgo**, **Ir para Preparo** ou **Voltar para Esterilização**).
+
+> [!IMPORTANT] Em carga reprovada, a **emissão de etiquetas estéreis fica bloqueada** e o registro de não conformidade é gravado na auditoria.
+
+**Carga aprovada.** Ao confirmar, a tela exibe **Esterilização Concluída**, com o lote gerado e o botão **Imprimir Etiqueta**.
+
 ### Descrição dos Campos
 
 | Campo | Obrigatório | Descrição |

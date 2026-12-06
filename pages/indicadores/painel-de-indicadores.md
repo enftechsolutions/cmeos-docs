@@ -1,48 +1,53 @@
 ---
 title: Painel de Indicadores
-description: Dashboard de KPIs para gestão quantitativa da CME.
+description: 'Painel CME Full (Gestão 360): indicadores do fluxo interno, do processamento externo e de materiais de terceiros.'
 ---
+## Painel de Indicadores: Gestão Operacional CME
 
-## **📊 Painel de Indicadores**
+### Finalidade
 
-### **Finalidade**
+O painel **CME Full (Gestão 360º)** reúne os indicadores do **fluxo interno**, do **processamento externo** e dos **materiais de terceiros** em um só lugar, com recursos de eficiência, consumo e relatórios detalhados.
 
-Dashboard de KPIs (Key Performance Indicators) para gestão quantitativa da CME. Apresenta métricas de produção, rankings de equipamentos, setores, materiais e operadores em um período selecionável, com exportação CSV.
-
-### **Como Utilizar**
+### Como Utilizar
 
 1. Acesse **Indicadores** no menu lateral.
-1. O dashboard carrega automaticamente com dados dos **últimos 30 dias** (padrão).
-1. No cabeçalho, ajuste o período usando os campos de **Data Inicial** e **Data Final**, depois clique em **"Filtrar"** para atualizar.
-1. Os **6 cards de KPI** no topo mostram: Lavagem (total expurgo), Esterilização (saída autoclave), Ciclos (equipamentos), Distribuição (itens entregues), Empréstimos (troca direta) e Estoque (saldo atual).
-1. Abaixo, a seção de **Rankings** exibe: Materiais Mais Produzidos (com barra de progresso proporcional), Produção por Equipamento, Demanda por Setor, Invólucros Mais Utilizados e Operadores com mais ações.
-1. Clique em **"Exportar"** (botão verde) para gerar CSV com todos os indicadores e rankings do período.
+1. Escolha o período e clique em **Filtrar**.
+1. Alterne entre as abas **Visão Geral** e **Relatórios Detalhados**.
+1. Clique em **Exportar** para gerar o arquivo com os dados do período.
 
-### **Campos e Informações**
+### Visão Geral
 
-| **KPI** | **Descrição** |
+| Grupo | Indicadores |
 | --- | --- |
-| Lavagem (Total Expurgo) | Quantidade de itens que passaram pelo expurgo no período |
-| Esterilização (Saída Autoclave) | Quantidade de itens esterilizados no período |
-| Ciclos (Equipamentos) | Número total de ciclos de maquinário realizados |
-| Distribuição (Itens Entregues) | Quantidade de itens distribuídos/dispensados aos setores |
-| Empréstimos (Troca Direta) | Quantidade de itens emprestados via troca direta entre setores |
-| Estoque (Saldo Atual) | Número total de itens atualmente no estoque (snapshot, não filtrado por período) |
+| **Volume Geral** | Ciclos Concluídos, Material Recebido, Material Distribuído, Desinfecção Química |
+| **Fluxo Externo** | Em Processamento Externo, Entradas Externas (Estéreis), Entradas Externas (Não Estéreis) |
+| **Eficiência e Qualidade** | Índice de Retrabalho, Tempo de Fila (min), Velocidade de Preparo (min), Volume Médio por Ciclo |
+| **Consumo** | Água Utilizada (L), Energia Utilizada (kWh), com o campeão de cada um |
+| **Canais de Saída** | Troca Direta Total e Requisição Total |
 
-| **Ranking** | **Descrição** |
-| --- | --- |
-| Materiais Mais Produzidos | Top materiais por quantidade esterilizada, com barra visual de proporção |
-| Produção por Equipamento | Equipamentos ranqueados por quantidade de ciclos, com tipo (Lavadora/Autoclave) |
-| Demanda por Setor | Setores ranqueados por quantidade de pedidos de material |
-| Invólucros Mais Utilizados | Tipos de embalagem mais usados no preparo |
-| Operadores | Profissionais ranqueados por número de ações registradas |
+Também aparecem o **Mapa de Horário de Pico**, o uso das máquinas, os materiais mais produzidos (Top 10), as embalagens mais usadas, os principais destinos externos e os ranking de unidades por troca e por pedidos.
 
-> [!NOTE] O KPI "Estoque" mostra o saldo atual no momento da consulta, não filtrado pelo período selecionado. Os demais KPIs são filtrados pelo intervalo de datas.
+### Relatórios Detalhados
 
-> [!IMPORTANT] A exportação CSV gera um arquivo completo com todos os KPIs e rankings do período, separado por seções (Indicadores Gerais, Produção por Equipamento, Demanda por Setor, Materiais Mais Produzidos, Invólucros).
+Tabelas por assunto, cada uma com data, setor, material e usuário:
 
-### **Impacto no Sistema**
+- Relatório de Recebimento (Expurgo)
+- Relatório de Distribuição Geral
+- Histórico de Troca Direta (sujo pelo limpo)
+- Histórico de Requisições (pedidos formais)
+- Histórico de Retrabalho (materiais sujos)
+- Relatório de Produção e Preparo
+- Relatório de Consumo (insumos e embalagens)
+- Entradas Externas (OPME)
+- Histórico de Ciclos de Maquinário
 
-- **Consulta apenas (leitura)**: Esta tela não altera dados.
-- Os dados são calculados a partir das tabelas Movimentação, CicloMaquinario, ItemMain e Requisição no período informado.
-- CSV é gerado client-side e baixado diretamente.
+### Notas Importantes
+
+> [!NOTE] **Retrabalho** é o material que voltou do Preparo para o Expurgo por estar sujo.
+
+> [!IMPORTANT] Em **Manutenção**, os totais de Triagem CME e Externa fecham com o Total Manutenção. Veja [Gestão de Manutenção](/manutencao/gestao-de-manutencao).
+
+### Impacto no Sistema
+
+- **Consulta apenas.** Esta tela não altera dados.
+- Os valores são calculados a partir das movimentações, ciclos, itens e requisições do período.

@@ -64,6 +64,19 @@ O Checklist de Preparo é o formulário onde o operador **valida a integridade, 
 
 ---
 
+### Conferência Guiada e Modo Manual
+
+Na etapa **3. Conferência de Itens**, o botão **Abrir Conferência Guiada** abre a [Conferência Guiada de Peças](/materiais/conferencia-guiada-de-pecas). Nela é possível:
+
+- bipar peças com QR Code, com opção de substituir uma peça por outra do Pool;
+- registrar **avaria, quebra ou extravio** de uma peça, que a envia para Manutenção ou a marca como extraviada;
+- confirmar uma **transferência auditada** quando a peça veio de outra caixa;
+- usar o **Checklist Guia Manual** em caixas e kits cujas peças não têm QR Code.
+
+> [!IMPORTANT] Se a conferência estiver incompleta, marque a declaração de ciência de que a caixa está sendo embalada incompleta e justifique a falta em Observações. Sem isso, o preparo não é finalizado.
+
+> [!NOTE] Em material respiratório ou de baixa temperatura, o resultado do preparo segue a rota indicada na tela (desinfecção de alto nível ou esterilização).
+
 ### Como Essa Tela Impacta o Restante do Sistema
 
 O Preparo é a **última etapa antes da esterilização**. Ao finalizar: o item recebe status `AGUARDANDO_ESTERILIZACAO` e fica disponível na fila de Nova Carga de esterilização; uma etiqueta de rastreabilidade é gerada com lote, validade (calculada pela embalagem), operador e data; a movimentação com `tipoEtapa: "PREPARO"` é registrada; e para kits/caixas incompletos, a lista de itens faltantes é anexada ao registro. A rejeição cria um ciclo de retrabalho que reinicia o processamento desde o Expurgo.
