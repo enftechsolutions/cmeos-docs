@@ -27,6 +27,20 @@ Exemplos típicos de cadastro: Clínica Ortopédica Sul Ltda, Dr. João Silva (c
 | Endereço Completo | Não | Endereço completo (Rua, Número, Bairro, Cidade - UF) |
 | Empresa Ativa no Sistema | — | Controla se a empresa aparecerá disponível para seleção nas telas operacionais |
 
+
+### Catálogo de materiais e importação
+
+Cada empresa externa possui um **catálogo de materiais**, usado na [Entrada de Materiais Externos](/materiais-externos/materiais-externos). No cartão da empresa:
+
+| Ação | Descrição |
+| --- | --- |
+| **Catálogo** | Abre o catálogo da empresa para cadastrar, classificar (reprocessável ou OPME de uso único) e editar materiais |
+| **Importar Materiais** | Importa o catálogo da empresa por planilha |
+| **Importar Planilha** (topo da tela) | Importa várias empresas de uma vez |
+| **Editar / Excluir** | Altera ou remove a empresa. Em vez de excluir, prefira inativar |
+
+A lista tem busca por nome, CNPJ ou e-mail, e o cartão mostra contato, endereço e a marcação **Inativa**.
+
 > [!NOTE] O campo **CNPJ / CPF** aceita os dois formatos. Se o cliente for um médico pessoa física, basta digitar o CPF — o sistema reconhece automaticamente e aplica a formatação correta. Para clínicas e empresas, use o CNPJ.
 
 ### Consultando e gerenciando empresas

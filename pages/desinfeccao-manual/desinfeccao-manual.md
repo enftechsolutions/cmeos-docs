@@ -32,6 +32,16 @@ Exibe uma tabela com todos os ciclos finalizados, contendo: data/hora de início
 
 ---
 
+**Aba: Testes Químicos e Misturas**
+
+Lista os registros de preparo de mistura e de testes químicos feitos nos postos de desinfecção, agrupados por vida útil da mistura. Cada registro mostra data e hora, vasilhame, produto e mistura, operador e status, com acesso à evidência (foto da fita de teste) e ao laudo em PDF. O cadastro do recipiente e a configuração do teste ficam em [Recipientes](/configuracoes/recipientes).
+
+> [!IMPORTANT] Se a mistura ou o **teste diário** estiverem expirados, o sistema mostra **Mistura fora da validade** ou **Validação de Produto Necessária** e bloqueia novos ciclos naquele vasilhame até **Refazer Mistura** ou **Realizar Teste Diário**.
+
+> [!NOTE] Itens que atingiram o limite de reprocessamento aparecem bloqueados e não podem ser selecionados.
+
+---
+
 ### Descrição dos Campos e Elementos
 
 | Elemento | Descrição |

@@ -1,46 +1,56 @@
 ---
 title: Estoque CME — Visão Consolidada e Inventário
-description: Estoque CME — Visão Consolidada e Inventário
+description: Gestão de patrimônio, materiais estéreis, rastreabilidade individual e controle de validades da CME.
 ---
-## 📦 Estoque CME — Visão Consolidada e Inventário
+## Estoque e Armazenamento CME
 
-### Finalidade
+### Finalidade da Tela
 
-Tela central de gestão patrimonial da CME. Exibe **apenas materiais de propriedade da CME** (patrimônio próprio), independentemente de estarem fisicamente na CME ou emprestados a setores. Oferece duas visualizações: **Visão Consolidada** (saldo agrupado por material) e **Inventário Detalhado** (lista individual de cada item com serial, validade e localização).
+Tela central de gestão patrimonial da CME. Reúne **patrimônio, materiais estéreis, rastreabilidade individual e controle de validades**. Está organizada em abas: **Estoque e Materiais**, **Controle de Validade**, **Itens Emprestados** e **Relatórios**, além do **Dashboard e Indicadores CME**.
+
+---
 
 ### Como Utilizar
 
-1. Acesse **Armazenamento → Estoque CME** no menu lateral.
-1. A tela abre na aba **Visão Consolidada** por padrão, mostrando quatro cards de estatísticas no topo: Patrimônio CME (total), Disponíveis (prontos para uso), Em Fluxo (processando em alguma etapa) e Em Uso (nos setores).
-1. Na tabela consolidada, cada linha representa um tipo de material com as colunas: Total, Disponível, Processando e Em Uso. Passe o mouse sobre o número de "Em Uso" para ver um tooltip detalhando quais setores possuem quantidades daquele material.
-1. A barra de progresso na coluna "Status" mostra o percentual de disponibilidade visual (verde = disponível).
-1. Use o painel lateral esquerdo para alternar entre **Visão Consolidada** e **Inventário Detalhado**, filtrar por **Classe de Material** (Instrumental, Respiratório, Insumo/Rouparia) e exportar relatórios (PDF ou CSV).
-1. No **Inventário Detalhado**, cada item aparece individualmente com serial, material, proprietário, localização atual, status e validade. Itens que estão fisicamente fora da CME aparecem com indicador "EM TRÂNSITO" na coluna Localização.
-1. Para **dispensar itens para um setor**: alterne para Inventário Detalhado, selecione os itens desejados (checkbox), clique em "Enviar p/ Setor" no painel lateral, informe o setor de destino e confirme.
-1. O botão **"+ Novo Item"** abre o modal de criação de material/item no estoque.
-1. O botão **"Registrar Baixa"** abre o modal para dar baixa definitiva em itens (perda, descarte, fim de vida útil).
+**1. Acompanhar o quadro de disponibilidade.** Os totais mostram **Patrimônio Geral CME** (itens físicos cadastrados), **Disponíveis (Prontos)**, **Em Processamento** (expurgo, preparo ou autoclave), **Emprestados / Setores** e a **Taxa de Disponibilidade**.
 
-### Campos e Informações
+**2. Buscar e filtrar (aba Estoque e Materiais).** Use a **Busca Rápida** por material, serial, lote ou modelo. Em **Mais filtros de busca**:
 
-| Campo / Coluna | Descrição |
+| Filtro | Opções |
 | --- | --- |
-| Patrimônio CME | Contagem total de itens que pertencem à CME (independente de localização física) |
-| Disponíveis (Prontos) | Itens com status `NO_ARMAZENAMENTO` ou `ESTERILIZADO_EM_ESTOQUE` fisicamente na CME |
-| Em Fluxo (Processando) | Itens em qualquer etapa do reprocessamento (expurgo, preparo, esterilização) |
-| Em Uso (Setores) | Itens dispensados/distribuídos para setores externos |
-| Classe de Material | Filtro: Instrumental, Respiratório ou Insumo/Rouparia |
-| Validade | Coloração semafórica: verde (>30 dias), amarelo (≤30 dias), vermelho (≤7 dias), vermelho forte (vencido) |
-| Ranking "Itens Emprestados" | Painel lateral mostrando os 10 setores com mais itens de patrimônio da CME em sua posse |
+| **Categoria / Classe** | Todas, Linha Respiratória, Caixas / Kits Cirúrgicos, Instrumental, Avulso e Insumo |
+| **Localização** | CME (Arsenal Central), setores, Em Trânsito |
+| **Situação** | Disponível, em uso, emprestado e demais |
+| **Etapa CME** | Trânsito, expurgo, preparo, esterilização, pronto |
 
-> [!NOTE] A Visão Consolidada agrupa por material e exibe o saldo. O Inventário Detalhado lista cada item individual com serial — é nesta segunda visão que se pode selecionar itens para dispensação.
+**3. Ler o Inventário Consolidado.** Cada linha é um material, com **Total**, **Disponível**, **Processando**, **Em Uso** e a barra de **Disponibilidade**. **Ver Itens** (ou **Ver Unidades Físicas**) abre cada unidade com serial, localização física, proprietário, **Situação / Posse**, ciclos e validade.
 
-> [!IMPORTANT] A lógica de patrimônio filtra automaticamente: itens que **pertencem a outros setores** mas estão na CME para reprocessamento **não aparecem** nesta tela. Eles são visíveis apenas no Estoque Setorial do respectivo setor proprietário.
+**4. Rastrear.** Em cada unidade, **Rastreabilidade Reversa e Histórico** abre a linha do tempo do item. **Ver Detalhes do Empréstimo e Posse** mostra com qual setor o material está.
 
-> [!CAUTION] A "Registrar Baixa" é uma operação definitiva (o item deixa de contar no patrimônio ativo). Use apenas para descarte, perda confirmada ou fim de vida útil do material.
+**5. Encaminhar para reprocessamento.** Use **Encaminhar para Reprocessamento** em itens vencidos ou próximos do vencimento que estejam no Arsenal da CME.
 
-### Impacto no Sistema
+**6. Controle de Validade.** Veja **Vencidos**, **Vencendo em até 7 dias** e **Vencendo em até 30 dias**, com a **Situação do Prazo** de cada item. O filtro de prazo aceita 7, 15 e 30 dias e uma data customizada. Selecione itens e use **Exportar PDF de Cobrança** ou **Exportar CSV**.
 
-- **Dispensação (Enviar p/ Setor)**: Altera o status do item para `DISPENSADO` e registra Movimentação com `acao: "DISPENSAR"`, setor de destino e observação.
-- **Novo Item**: Cria registro de ItemMain vinculado ao cliente, com serial gerado e status inicial `NO_ARMAZENAMENTO`.
-- **Baixa**: Remove o item do saldo ativo (altera status para `CONSUMIDO` ou equivalente).
-- **Exportações**: PDF abre em nova aba com relatório formatado (StockReportPDF). CSV gera download com separador `;` e encoding UTF-8 BOM.
+**7. Itens Emprestados.** Lista os **materiais da CME em posse de outros setores**, com **Solicitar Recolha / Encaminhar para Reprocessamento**.
+
+**8. Transferir propriedade.** É possível transferir a propriedade de materiais estéreis prontos para um setor. É obrigatório informar uma **observação justificativa**. Só itens estéreis prontos podem ser transferidos, e o mesmo material não pode aparecer em duas linhas.
+
+**9. Exportar.** Gere relatórios em **PDF** ou **CSV** de estoque e de validades.
+
+---
+
+### Notas Importantes
+
+> [!NOTE] Itens sem validade aparecem como **Sem Validade**. Isso é normal para materiais que estão em reprocessamento (expurgo, preparo), porque a validade e o lote anteriores são zerados quando o material volta ao fluxo.
+
+> [!IMPORTANT] Material fora da CME (em posse de um setor) **não pode ser reprocessado** daqui. É obrigatório receber a devolução física no Expurgo antes.
+
+> [!NOTE] Peças do Pool e kits desmontados não aparecem na listagem. Para consultá-los, use [Materiais e Kits](/materiais/materiais-e-kits).
+
+> [!CAUTION] Caixas marcadas como **Incompleta** aparecem sinalizadas. Confira a composição antes de dispensar.
+
+---
+
+### Como Essa Tela Impacta o Restante do Sistema
+
+A tela consulta o saldo e alimenta as exportações. **Encaminhar para Reprocessamento** envia o item ao fluxo de limpeza. **Transferir propriedade** muda o setor proprietário do material, com histórico.

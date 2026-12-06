@@ -1,41 +1,37 @@
 ---
 title: 'Distribuição: Devolução de Materiais'
-description: 'Distribuição: Devolução de Materiais'
+description: Painel do Expurgo para receber a devolução física de materiais que estavam em posse dos setores.
 ---
-## 🔄 Distribuição: Devolução de Materiais
+## Devolução de Materiais (Expurgo)
 
-### Finalidade
+### Finalidade da Tela
 
-Registrar a **devolução de materiais** que foram distribuídos via requisição. O setor que recebeu o material devolve à CME para reprocessamento, usando o código da requisição original e identificação do portador.
+Painel do Expurgo para **receber a devolução física** dos materiais que saíram da CME por requisição. A devolução confere o que volta, dá baixa no pedido e encaminha o material ao Expurgo para limpeza e descontaminação.
+
+---
 
 ### Como Utilizar
 
-1. Acesse **Distribuição → Confirmação de Retirada** no menu lateral.
-1. Na coluna esquerda, a lista exibe todas as **requisições em aberto** (status `ABERTA`) — ou seja, materiais que foram entregues mas ainda não foram devolvidos.
-1. Use o campo de busca para filtrar por paciente, setor, material ou ID da requisição.
-1. Clique em uma requisição para selecioná-la. O painel direito ("Detalhes da Devolução") mostra o resumo: material, serial/lote e setor.
-1. No campo **"Código da Requisição"**, informe ou bipe o código de validação original da requisição (mesmo código usado na entrega).
-1. No campo **"Responsável pela Devolução"**, escaneie o crachá do profissional que está devolvendo (via UserScanInput). O sistema detecta automaticamente nome e matrícula.
-1. Clique em **"Confirmar Recebimento"** para registrar a devolução.
-1. Mensagem de sucesso aparece por 5 segundos e a lista é atualizada automaticamente.
+**1. Ver o resumo.** O topo mostra **Pedidos em Aberto** (aguardando devolução física), **Volumes a Retornar** (itens e caixas fora da CME), **Setores em Posse** e **Cirúrgico / Urgências**.
 
-### Campos e Informações
+**2. Filtrar.** Alterne entre **Todos**, **Setorial** e **Centro Cirúrgico**. Use a busca textual (paciente, setor, material, código ou serial) e **Mais filtros de busca**: setor em posse, prioridade (**Apenas Urgências**, **Cirúrgicas**) e período.
 
-| Campo | Descrição |
-| --- | --- |
-| Lista de Abertas | Requisições com status ABERTA. Mostra: ID, setor, paciente/leito, serial ou lote, material |
-| Busca | Filtro local por paciente, setor, ID ou material |
-| Código da Requisição | Campo de scan/digitação do código de validação original (UnifiedScanInput) |
-| Responsável pela Devolução | Scan de crachá (UserScanInput) — detecta nome e matrícula automaticamente |
+**3. Localizar por código.** O campo **Localizar / Devolver por QR Code ou Código** abre o pedido direto pelo QR Code do material.
 
-> [!NOTE] O UserScanInput detecta automaticamente os dados do profissional ao escanear o crachá. Nome e matrícula são preenchidos sem digitação manual.
+**4. Receber.** Abra **Ver materiais deste pedido**. Cada linha mostra **Material / Caixa**, **Origem**, **Quantidade / Identificador**, **Composição Interna** e **Destino no Retorno** (Expurgo). Confira os materiais e clique em **Receber** (ou **Receber Devolução** para o pedido inteiro). Itens com QR Code devem ser lidos individualmente.
 
-> [!IMPORTANT] O código de validação informado **deve corresponder** ao código da requisição selecionada. Caso contrário, o sistema retorna erro de validação.
+**5. Comprovante.** **Baixar Comprovante PDF** gera o comprovante do pedido.
 
-> [!CAUTION] Ao confirmar a devolução, o item volta para o fluxo de reprocessamento (retorna ao expurgo). Certifique-se de que o item físico está sendo efetivamente entregue à CME.
+---
 
-### Impacto no Sistema
+### Notas Importantes
 
-- A requisição é fechada (status `DEVOLVIDA` ou equivalente).
-- O item retorna ao fluxo: status muda para `AGUARDANDO_LIMPEZA` para reprocessamento.
-- Registra: quem devolveu (nome + matrícula), quem recebeu na CME (usuário logado) e data/hora.
+> [!IMPORTANT] O destino de todo material devolvido é o **Expurgo (limpeza e descontaminação)**. Material devolvido não volta direto ao estoque.
+
+> [!NOTE] Pedidos de Centro Cirúrgico são marcados como **Cirúrgico** e podem estar **Em Cirurgia**. Para sessões cirúrgicas, o retorno também passa pelo check-out da sala.
+
+---
+
+### Como Essa Tela Impacta o Restante do Sistema
+
+Receber a devolução encerra o pedido, retira o material da posse do setor e o coloca na fila do Expurgo, em Aguardando Limpeza. Veja [Expurgo](/limpeza-expurgo/expurgo).

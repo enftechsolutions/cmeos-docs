@@ -7,5 +7,10 @@
   "modelos": "Modelos",
   "recipientes": "Recipientes",
   "reprocessadoras": "Reprocessadoras",
-  "usuarios": "Usuários"
+  "usuarios": "Usuários",
+  "perfis-de-acesso": "Perfis de Acesso",
+  "setores": "Setores",
+  "regras-operacionais": "Regras Operacionais",
+  "centro-cirurgico": "Centro Cirúrgico",
+  "impressora": "Impressora de Etiquetas"
 }

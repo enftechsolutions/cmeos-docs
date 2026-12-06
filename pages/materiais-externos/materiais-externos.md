@@ -21,6 +21,14 @@ Registrar o recebimento de materiais vindos de **empresas externas** ou **setore
 1. Preencha **Observações Gerais** (opcional) e anexe o **Laudo de Esterilização** ou **Comprovante de Entrada** (foto/imagem, opcional).
 1. Clique em **"Registrar Entrada"** para salvar.
 
+### Novidades (versão 1.4.0)
+
+- **Catálogo por empresa externa.** Cada empresa externa tem seu catálogo de materiais, mantido em **Configurações > Empresas Externas**. Ao registrar a entrada, o material é escolhido do catálogo da empresa. Se não existir, é possível cadastrá-lo na hora.
+- **Bipagem múltipla de QR Codes.** Vários itens do mesmo material podem ser bipados na mesma entrada.
+- **OPME de uso único (descartável).** Existe a marcação explícita de OPME descartável. Ao ser entregue ao paciente, o item encerra o ciclo e não volta ao estoque.
+- **Relatórios em PDF.** É possível exportar o **Relatório Geral de Entradas** e o comprovante de uma entrada.
+- **Filtros no histórico.** Busca por material, lote, entregador ou clínica, filtro por empresa e botões **Expandir Todos** e **Recolher Todos**.
+
 ### Campos e Informações
 
 | Campo | Descrição |
@@ -32,7 +40,7 @@ Registrar o recebimento de materiais vindos de **empresas externas** ou **setore
 | Lote | Número do lote (obrigatório apenas para materiais estéreis) |
 | Validade | Data de validade (obrigatório apenas para materiais estéreis) |
 | Quantidade | Número de unidades por linha de material |
-| Laudo / Comprovante | Upload de imagem (câmera ou arquivo). Enviado como base64 |
+| Laudo / Comprovante | Upload de imagem (câmera ou arquivo). Guardado no armazenamento em nuvem |
 | Observações Gerais | Campo de texto livre para detalhes adicionais |
 
 > [!NOTE] O relógio no cabeçalho do modal é atualizado em tempo real (a cada segundo) enquanto o formulário está aberto, registrando o momento exato da entrada.
@@ -45,5 +53,5 @@ Registrar o recebimento de materiais vindos de **empresas externas** ou **setore
 
 - Cria registros na tabela `EstoqueExterno` com status `EM_ESTOQUE`, vinculados à empresa ou setor de origem.
 - Cada item recebe `nomeMaterial`, `lote`, `dataValidade` e `quantidade` conforme preenchido.
-- O arquivo de laudo é armazenado como base64 no registro da entrada.
+- O arquivo de laudo é guardado no armazenamento em nuvem e vinculado à entrada.
 - Itens estéreis entram disponíveis para uso imediato; não estéreis entram para reprocessamento.

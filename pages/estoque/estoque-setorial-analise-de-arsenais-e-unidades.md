@@ -1,45 +1,54 @@
 ---
 title: Estoque Setorial — Análise de Arsenais e Unidades
-description: Estoque Setorial — Análise de Arsenais e Unidades
+description: Patrimônio e materiais em posse de cada setor, com visão consolidada de todos os setores.
 ---
-## 🏥 Estoque Setorial — Análise de Arsenais e Unidades
+## Estoque e Patrimônio Setorial
 
-### Finalidade
+### Finalidade da Tela
 
-Permite visualizar **todo o patrimônio vinculado a um setor específico**, independentemente de onde o item esteja fisicamente. Se um setor (ex.: Centro Cirúrgico) possui 50 materiais patrimoniados, esta tela mostra todos — incluindo os que estão na CME passando por reprocessamento, identificados com o marcador "EM TRÂNSITO".
+Mostra o **controle de patrimônio vinculado a cada setor**: o que pertence ao setor, o que a CME emprestou a ele, o que está em trânsito ou na CME em reprocessamento e as validades críticas. Também oferece uma **visão consolidada de todos os setores**.
+
+---
 
 ### Como Utilizar
 
-1. Acesse **Armazenamento → Estoque Setorial** no menu lateral.
-1. No seletor **"Selecionar Proprietário"**, escolha o setor desejado. Perfis Administrador e Operador CME têm acesso à opção "TODOS OS SETORES (Geral)" para visão global.
-1. A tabela carrega mostrando todos os itens cujo `setorProprietarioId` corresponde ao setor selecionado.
-1. Use o campo **"Buscar Material / Serial"** para filtrar por nome ou código serial.
-1. Use o filtro **"Filtrar por Status"** para segmentar: Em Arsenal/Uso, Disponível (Pronto), No Expurgo, No Preparo, Na Esterilização.
-1. A coluna **"Localização Atual"** mostra onde o item está fisicamente. Quando o item está na CME mas pertence a outro setor, o indicador **"EM TRÂNSITO"** aparece com ponto pulsante azul.
-1. A coluna **Validade** possui coloração semafórica (verde >30 dias, amarelo ≤30 dias, vermelho ≤7 dias, vermelho forte = vencido).
-1. Use os botões **PDF** e **CSV** para exportar o relatório do setor selecionado. O rodapé da página também oferece o botão "PDF de Patrimônio".
-1. A paginação (15 itens por página) aparece no rodapé da tabela.
+**1. Escolher o setor.** No **Seletor de Setor Proprietário**, selecione o setor ou **TODOS OS SETORES (Geral Institucional)**. Filtre a lista de setores por nome.
 
-### Campos e Informações
+**2. Ler os totais.** Para o setor escolhido aparecem **Patrimônio Próprio**, **Presente no Local**, **Empréstimos CME**, **Em Trânsito / Na CME** e **Validades Críticas**.
 
-| Campo / Coluna | Descrição |
+**3. Filtrar.** Em **Mais filtros de busca**:
+
+| Filtro | Opções |
 | --- | --- |
-| Selecionar Proprietário | Dropdown de setores. "TODOS OS SETORES" disponível apenas para Admin/Operador |
-| Serial / QR Code | Código serial do item + Lote atual (se houver) |
-| Material / Modelo | Nome do material e modelo/classe vinculada |
-| Proprietário | Setor dono do material |
-| Localização Atual | Setor onde o item está fisicamente. Indicador "EM TRÂNSITO" quando difere do proprietário |
-| Status | Badge colorido: Disponível (verde), No Arsenal/Uso (azul), No Expurgo (laranja), No Preparo (índigo), Esterilização (roxo) |
-| Validade | Data de validade com coloração semafórica |
+| **Busca Material / Serial** | Nome, serial ou lote |
+| **Categoria / Classe** | Instrumental, Respiratório, Caixas / Kits, Avulso e Insumo |
+| **Situação de Trânsito** | **No Setor (Em Arsenal / Uso)** ou **Fora / Em Trânsito na CME** |
 
-> [!NOTE] Esta tela é complementar ao Estoque CME. Enquanto o Estoque CME mostra o patrimônio da CME, o Estoque Setorial mostra o patrimônio de cada setor consumidor — mesmo que parte dele esteja temporariamente na CME.
+**4. Inspecionar.** O **Inventário de Materiais do Setor** agrupa por material, com colunas **Empréstimo CME** e **Na CME (Trânsito)**. **Ver Itens** abre as unidades em três grupos: **Itens de Patrimônio Próprio**, **Itens em Empréstimo da CME** e **Itens sob Posse do Setor**. Cada unidade mostra serial, localização, situação, etapa na CME, ciclos e validade.
 
-> [!IMPORTANT] O indicador "EM TRÂNSITO" significa que o item pertence ao setor selecionado, mas está fisicamente na CME (em reprocessamento ou armazenamento centralizado). O setor não perdeu a posse — o item voltará após o ciclo.
+**5. Rastrear.** **Rastreabilidade Reversa e Histórico** abre a linha do tempo do item.
 
-> [!CAUTION] Apenas perfis **Administrador** e **Operador CME** podem visualizar "TODOS OS SETORES". Demais perfis veem apenas setores aos quais têm acesso.
+**6. Exportar.** Use **PDF do Setor**, **PDF Geral Institucional** (consolidado de todos os setores) ou **CSV**.
 
-### Impacto no Sistema
+---
 
-- **Consulta apenas (leitura)**: Esta tela não altera dados. É puramente analítica/consultiva.
-- **Exportação PDF**: Gera relatório formatado (StockReportPDF) com estatísticas de disponível/processando/em uso, aberto em nova aba.
-- **Exportação CSV**: Download com separador `;`, encoding UTF-8 BOM, contendo Serial, Material, Proprietário, Status, Setor Atual e Validade.
+### Marcadores da lista
+
+| Marcador | Significado |
+| --- | --- |
+| **Próprio** | Patrimônio do setor, que está com ele |
+| **Emprést.** | Patrimônio da CME emprestado ao setor |
+| **No Setor** | Material em posse do setor |
+| **Na CME** | Material do setor que está na CME em reprocessamento |
+
+---
+
+### Notas Importantes
+
+> [!NOTE] Material do setor que está na CME para reprocessamento aparece **aqui**, no setor proprietário. Ele não aparece no Estoque CME, que lista apenas o patrimônio da própria CME.
+
+---
+
+### Como Essa Tela Impacta o Restante do Sistema
+
+A tela é de consulta e exportação. Os dados de posse são os mesmos usados na Distribuição, na Troca Direta e no Inventário Físico.

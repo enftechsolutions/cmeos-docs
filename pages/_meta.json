@@ -7,10 +7,15 @@
   "preparo": "Preparo",
   "esterilizacao": "Esterilização",
   "estoque": "Estoque",
+  "materiais": "Materiais e Kits",
   "materiais-externos": "Materiais Externos",
   "processamento-externo": "Processamento Externo",
   "distribuicao": "Distribuição",
+  "centro-cirurgico": "Centro Cirúrgico",
+  "manutencao": "Manutenção",
   "indicadores": "Indicadores",
   "auditoria": "Auditoria",
-  "configuracoes": "Configurações"
+  "configuracoes": "Configurações",
+  "meus-dados": "Meus Dados",
+  "admin": "Administração"
 }

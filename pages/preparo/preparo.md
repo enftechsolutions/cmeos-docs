@@ -46,6 +46,15 @@ A Área de Preparo é onde os materiais limpos são **inspecionados, montados, e
 
 ---
 
+### Caixas, Kits Lógicos e Peças do Pool
+
+- **Kit Lógico.** Kits montados por receita aparecem com o selo **Kit Lógico** e permanecem na fila depois da limpeza, até o preparo.
+- **Caixa Incompleta.** Caixas embaladas com peças faltando aparecem com o selo **Incompleta**.
+- **Peça do Pool.** Se você bipar uma peça que está no Pool, o sistema avisa: abra primeiro a caixa ou o kit na fila e vincule a peça por lá. Veja [Materiais e Kits](/materiais/materiais-e-kits).
+- **Limite de reprocessamento.** Material que atingiu o limite de ciclos aparece bloqueado e é desativado pelo sistema.
+- **Rejeitar Limpeza.** O botão devolve o item ao Expurgo e exige descrição do motivo (por exemplo, sujidade residual ou oxidação).
+- **Material externo.** Itens externos aparecem com o selo **Externo** e seguem o mesmo fluxo.
+
 ### Como Essa Tela Impacta o Restante do Sistema
 
 A Fila de Preparo é uma **tela de navegação** — sua principal função é direcionar o operador ao Checklist de cada item. Não realiza alterações no banco de dados; toda a lógica de processamento está no formulário de Checklist (próxima tela).

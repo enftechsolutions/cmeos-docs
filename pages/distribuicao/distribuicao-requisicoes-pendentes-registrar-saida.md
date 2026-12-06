@@ -1,39 +1,63 @@
 ---
 title: 'Distribuição: Requisições Pendentes (Registrar Saída)'
-description: 'Distribuição: Requisições Pendentes (Registrar Saída)'
+description: Fila de atendimento da CME para requisições setoriais, urgências e trocas pendentes.
 ---
-## 📋 Distribuição: Requisições Pendentes (Registrar Saída)
+## Distribuição: Registro Geral de Movimentações e Fila de Atendimento
 
-### Finalidade
+### Finalidade da Tela
 
-Fila de **requisições de materiais feitas pelos setores** que aguardam atendimento pela CME. Cada requisição representa um pedido de material estéril que precisa ser validado com código de segurança antes da entrega.
+Reúne a **fila de atendimento da CME**: requisições setoriais, urgências do Centro Cirúrgico e trocas diretas pendentes. É aqui que a CME confere o código do solicitante e **registra a saída** dos materiais.
+
+---
 
 ### Como Utilizar
 
-1. Acesse **Distribuição → Registrar Saída** no menu lateral.
-1. A tela exibe cards em grid (3 colunas) — cada card representa uma requisição pendente.
-1. Cada card mostra: badge "Pendente" (vermelho), ID da requisição, nome do material solicitado (com quantidade se >1), setor de destino e nome do solicitante.
-1. Clique em **"Validar e Atender"** no card para abrir o modal de atendimento (AtenderRequisicaoModal).
-1. No modal, informe o **código de validação** (código de segurança fornecido pelo solicitante) para confirmar a entrega.
-1. Após validação bem-sucedida, a requisição é atendida e removida da fila.
-1. Use o botão **"Atualizar Lista"** no canto superior direito para recarregar as requisições.
+**1. Escolher a aba.**
 
-### Campos e Informações
-
-| Campo | Descrição |
+| Aba | O que mostra |
 | --- | --- |
-| ID da Requisição | Identificador numérico único da solicitação |
-| Material | Nome do material ou material externo solicitado. Quantidade exibida quando >1 |
-| Setor de Destino | Setor que solicitou o material |
-| Solicitante | Nome do profissional que fez o pedido |
-| Código de Validação | Código de segurança necessário para confirmar a entrega (informado no modal) |
+| **Setorial** | Fila de atendimento das requisições dos setores |
+| **Trocas com Crédito** | Protocolos de troca direta 1:1 e rotas de coleta com materiais limpos a entregar |
+| **Trocas Sem Crédito** | Materiais em reprocessamento na CME cujo setor retirará o próprio exemplar esterilizado (retorno próprio) |
+| **Histórico de Registros** | Registros já concluídos. Veja [Registros Gerais](/entrada-de-material/registros-gerais) |
 
-> [!NOTE] A fila mostra apenas requisições com status pendente. Requisições já atendidas desaparecem automaticamente da lista.
+**2. Filtrar.** Use a **Busca Geral** (paciente, solicitante, setor, item ou código) e **Mais filtros de busca**: setor de destino, prioridade (**Apenas Urgências**, **Apenas Agendadas**) e período.
 
-> [!IMPORTANT] O código de validação é uma camada de segurança que garante que apenas o solicitante autorizado pode retirar o material. Sem o código correto, a requisição não é atendida.
+**3. Priorizar.** A fila mostra prioridade (**Urgência**, **Agendado** ou **Normal**) e se a cirurgia está **Em Cirurgia**. Requisições de urgência e antigas devem ser atendidas primeiro. Quando uma urgência chega da sala cirúrgica, a tela avisa e oferece **Ir para Sala**.
 
-### Impacto no Sistema
+**4. Atender uma requisição.** Abra **Ver Itens Solicitados** para ver material, quantidade solicitada, atendidos e aguardando. Clique em **Verificar Entrega** (ou **Validar Código e Atender Solicitação**) e informe o **código de validação** do solicitante. Depois da validação, selecione os itens físicos a dispensar.
 
-- Ao atender: o item é dispensado ao setor solicitante, alterando status para `DISPENSADO`.
-- Movimentação registrada com `tipoEtapa: "DISTRIBUICAO"`.
-- A requisição passa de pendente para atendida (status `ABERTA` para entrega).
+**5. Atender uma troca.** Em **Trocas com Crédito**, clique em **Entregar / Baixar**. A tela mostra por material o **Recebido (Entrada)**, o **Entregue (Saída)** e o **Saldo Pendente**. **Ver Histórico** abre a linha do tempo do protocolo.
+
+**6. Atualizar.** **Atualizar Fila** recarrega a lista.
+
+---
+
+### Descrição dos Campos e Elementos
+
+| Coluna | Descrição |
+| --- | --- |
+| **Horário / Data** | Quando a requisição foi criada ou está agendada |
+| **Código** | Código de validação de 6 dígitos |
+| **Destino e Solicitante** | Setor e quem pediu |
+| **Prioridade** | Urgência, Agendado ou Normal |
+| **Itens / Saldo** | Itens pedidos e, nas trocas, o saldo pendente |
+| **Status** | Pendente, Em Cirurgia, Quitado |
+
+Na troca, os tipos são **Troca 1:1** (com crédito), **Rota de Coleta** e **Sem Crédito** (retorno próprio).
+
+---
+
+### Notas Importantes
+
+> [!IMPORTANT] A validação do código garante que o material está sendo entregue ao destino correto.
+
+> [!NOTE] Requisição imediata expira em 24 horas. Requisição agendada expira 24 horas após o horário agendado. O sistema fecha as expiradas automaticamente.
+
+> [!NOTE] Material com validade vencida não pode ser dispensado. Itens saem pela regra de validade mais antiga primeiro.
+
+---
+
+### Como Essa Tela Impacta o Restante do Sistema
+
+Atender uma requisição muda o item físico para distribuído (ou consumido, para material de uso único), registra a movimentação com o atendente e atualiza a posse do setor. A baixa de troca atualiza o saldo do protocolo, que ao chegar a zero fica **Quitado**.
