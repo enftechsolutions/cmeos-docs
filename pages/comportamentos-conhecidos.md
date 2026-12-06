@@ -88,6 +88,7 @@ Na lista de [Usuários](/configuracoes/usuarios), um usuário recém-criado pode
 | No **Novo Agendamento** do Centro Cirúrgico, uma data passada é aceita e o procedimento padronizado pode ficar como "Procedimento geral" | Confira data e procedimento na lista depois de salvar. Para o cesto, monte os materiais na própria sala |
 | Na **Busca Rápida** (Ctrl K), palavras com acento podem não achar a tela | Digite sem acento (por exemplo, "inventario") |
 | Na importação de **Empresas Externas**, um nome que já existe é criado de novo | Confira a lista antes de importar. A importação de Modelos ignora os que já existem |
+| Na importação de **Caixas com Composição**, a pré-visualização marca como válida uma caixa que já existe. O aviso "Já possuíam composição" só vem no resultado final, e a composição existente não é alterada | Confira o catálogo antes de importar. Para mudar a composição de uma caixa que já existe, edite-a no catálogo |
 | No cadastro de **Caixa / Kit** em Novo Material, o aviso pode dizer "0 no Pool" mesmo com peças livres no Pool | Confira a aba **Pool de Peças** antes de cadastrar mais peças |
 | No cadastro de peças do **Pool**, bipar o mesmo serial duas vezes seguidas muito rápido o coloca duas vezes na lista. **Cadastrar** com a lista vazia não avisa nada | Bipe cada peça uma vez, confira a lista e remova repetidas com **Limpar lista** |
 | Em **Registrar Baixa Por Lote**, uma quantidade acima do saldo é reduzida ao saldo sem aviso | Confira o **Saldo de Itens Disponíveis para Baixa** antes de confirmar |
