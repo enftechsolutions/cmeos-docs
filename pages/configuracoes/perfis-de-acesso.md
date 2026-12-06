@@ -16,7 +16,11 @@ Controla **quais telas cada perfil enxerga e o que pode fazer nelas**. Cada usu�
 
 **1b. Ler os cartões.** Cada perfil aparece como um cartão com a etiqueta **Local** (criado pelo hospital) ou **Global** (gabarito do sistema), a descrição, o número de usuários que o usam e a quantidade de **módulos visíveis**. O botão é **Editar** nos perfis locais e **Editar gabarito** nos globais.
 
+**1c. Perfis que acompanham o sistema.** Os gabaritos globais são **Administrador**, **Enfermeiro**, **Técnico de Enfermagem**, **Requisitor - Enfermeiro/Fisio/fono**, **Supervisor Setorial** e **System Admin**. O hospital também pode ter perfis locais, como o **Operador Clinico**.
+
 **2. Perfis globais.** Perfis marcados como **globais** são **gabaritos fixos do sistema**. Eles não podem ser editados. Para adaptar um deles, use **Duplicar para customizar** na lista.
+
+**2b. Ler a matriz de permissões.** Ao abrir um perfil (botão **Editar** ou **Editar gabarito**), a tabela lista cada módulo com as colunas **Ver**, **Criar**, **Editar** e **Excluir**, e os atalhos **alternar tudo** e **limpar**. Os módulos ficam em grupos: **Visão Geral**, **Processamento CME & Centro Cirúrgico**, **Fluxo de Distribuição**, **Arsenal e Inventário**, **Cadastros e Configurações** e **Administração e Segurança**. Abaixo dos módulos ficam as **capacidades**, que são permissões especiais: **Forçar finalização de ciclo**, **Solicitar/atender em nome de terceiros**, **Ver histórico de todos os setores**, **Ver código de validação no histórico**, **Gerenciar plano e faturamento** e **Importar usuários em lote**. A **Prévia do menu** mostra como ficará o menu desse perfil.
 
 **3. Criar um perfil.** Clique em **Novo Perfil de Acesso** e preencha:
 

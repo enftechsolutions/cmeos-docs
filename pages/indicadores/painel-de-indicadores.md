@@ -1,6 +1,6 @@
 ---
 title: Painel de Indicadores
-description: Painel CME Full (Gestão 360): indicadores do fluxo interno, do processamento externo e de materiais de terceiros.
+description: 'Painel CME Full (Gestão 360): indicadores do fluxo interno, do processamento externo e de materiais de terceiros.'
 ---
 ## Painel de Indicadores: Gestão Operacional CME
 

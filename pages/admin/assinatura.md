@@ -23,7 +23,16 @@ Permite acompanhar o **plano contratado**, os benefícios, o **histórico de fat
 | **Vencimento próximo** | Fatura vence em até 7 dias | Acesse o histórico para antecipar |
 | **Processando Alteração de Plano** | Troca de plano em andamento no gateway de pagamento | Aguarde, ou use **Reprocessar Solicitação** se travar |
 
-**3. Comparar planos.** A **Tabela Comparativa de Planos** mostra o que cada plano inclui. Para trocar, selecione o plano desejado. A solicitação é processada em segundo plano.
+**3. Comparar planos.** A **Tabela Comparativa de Planos** mostra o que cada plano inclui:
+
+| Benefício | Free (por até 90 dias) | Standard | Premium |
+| --- | --- | --- | --- |
+| Armazenamento em disco | 3 GB | 10 GB | Ilimitado |
+| Limite de arquivos e fotos | 15.000 | 50.000 | Ilimitado |
+| Qualidade Full HD+, Relatórios avançados e Inteligência Artificial (CME.IA) | Não | Sim | Sim |
+| Preço | Gratuito | R$ 999,90 por mês | Sob consulta |
+
+Os valores acima eram os exibidos na versão 1.4.0 e podem mudar. Para trocar, selecione o plano desejado. A solicitação é processada em segundo plano.
 
 **4. Consultar o histórico.** **Histórico de Pagamentos** lista **Data Emissão**, **Valor**, **Vencimento**, **Status** e **Ação** (**Ver Fatura**).
 

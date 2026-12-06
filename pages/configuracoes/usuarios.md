@@ -1,64 +1,105 @@
 ---
 title: Usuários
-description: Como criar e gerenciar os acessos dos colaboradores ao CME.OS.
+description: Como criar, importar e convidar os colaboradores que acessam o CME.OS.
 ---
-## 👥 Equipe e Usuários
+## Equipe e Usuários
 
-Nesta seção são cadastrados todos os colaboradores que terão acesso ao sistema. É aqui que o administrador cria os logins, define as senhas iniciais, registra o cargo e o número de conselho profissional de cada funcionário, e — o mais importante — determina **qual nível de acesso** cada pessoa terá no sistema.
+### Finalidade da Tela
 
-### Como cadastrar um novo usuário
+É aqui que o administrador cadastra os colaboradores que acessam o sistema, define o **perfil de acesso**, o **cargo**, o **crachá** e os **setores** de cada um. Toda ação registrada no CME.OS é rastreada ao usuário que a executou.
 
-1. Acesse **Usuários**
-1. Clique em **+ Novo Usuário**
-1. Preencha os dados e clique em **Salvar Funcionário**
+No menu, acesse **Configurações > Usuários**. A tela **Equipe e usuários** tem três botões no topo: **Importar planilha**, **Convidar equipe** e **Novo usuário**.
 
-### Campos do cadastro
+---
 
-| Campo | Obrigatório | Descrição |
-| --- | --- | --- |
-| Nome Completo | ✅ Sim | Nome do funcionário como aparecerá em todo o sistema |
-| Cargo / Função | Não | Cargo institucional (ex: "Enf. CME", "Técnico de Enfermagem", "Aux. Expurgo") |
-| Registro Profissional | Não | Número do conselho profissional (COREN para enfermeiros e técnicos, CRM para médicos) |
-| Acesso (Login) | ✅ Sim | Identificador único que o funcionário usará para entrar no sistema. Não pode ser repetido |
-| Senha | ✅ Sim | Senha inicial de acesso. O funcionário pode alterá-la posteriormente pelo seu perfil |
-| Perfil de Acesso | ✅ Sim | Define o nível de permissão do usuário no sistema (ver tabela abaixo) |
-| Setor (Lotação) | Não | Setor ao qual o funcionário está vinculado. Quando informado, o sistema pode filtrar e organizar registros por setor |
+### Como consultar a lista
 
-### Perfis de acesso disponíveis
+A tabela mostra **Nome** (com o e-mail), **Perfil**, **Setores** e **Status**. A busca procura por nome, e-mail, crachá e cargo ao mesmo tempo. Os filtros separam por **perfil**, **setor** e **status** (por padrão, só **Ativos**). A paginação oferece 10, 15, 25 ou 50 linhas por página. Clique no nome para abrir o usuário.
 
-O **Perfil de Acesso** é o campo mais crítico do cadastro. Ele determina o que o usuário pode ou não fazer dentro do sistema:
+---
 
-| Perfil | Descrição |
+### Como cadastrar um usuário
+
+1. Clique em **Novo usuário**. Abre um painel lateral com três abas.
+1. Preencha as abas e clique em **Criar usuário**.
+
+**Aba Dados**
+
+| Campo | Observação |
 | --- | --- |
-| **System Admin** | Perfil reservado para a administração da plataforma CME.OS. Não deve ser atribuído a funcionários da instituição |
-| **Administrador** | Acesso completo ao sistema — configurações, relatórios, usuários, equipamentos e todos os módulos operacionais. Indicado para a chefia do CME e coordenação de enfermagem |
-| **Enfermeiro** | Acesso aos módulos operacionais e de supervisão. Pode registrar e validar processos, mas com restrições nas configurações do sistema |
-| **Operador** | Acesso restrito às telas operacionais do dia a dia (expurgo, esterilização, distribuição). Não acessa configurações nem relatórios gerenciais |
+| **Foto de perfil** | Opcional. Tire pela câmera ou carregue JPG, PNG ou WEBP de até 5 MB |
+| **Nome completo** | Obrigatório |
+| **CPF** | Obrigatório. O sistema valida os dígitos e recusa com **CPF inválido** |
+| **Telefone** e **Data de nascimento** | Opcionais |
+| **Cargo** | Opcional. Cargos que o hospital já cadastrou |
+| **Conselho profissional** | Opcional. Exemplo: COREN-SP |
+| **Crachá / matrícula** | Somente números e **único**. Se já existir, o sistema avisa **Crachá já cadastrado**. O crachá é o que identifica a pessoa quando ela é bipada ou digitada em telas como Requisição, Coleta e Troca Direta |
 
-> [!IMPORTANT] O perfil **System Admin** é exclusivo da equipe técnica responsável pela plataforma e não deve ser atribuído a nenhum funcionário da instituição de saúde, por mais que seja um administrador.
+**Aba Acesso**
 
-> [!CAUTION] O **login** é o identificador único de cada usuário e não pode ser reutilizado. Escolha um padrão consistente para a instituição (ex: primeiro nome + sobrenome, ou matrícula funcional) para evitar confusões.
+| Campo | Observação |
+| --- | --- |
+| **E-mail de login** | Obrigatório |
+| **Nome de usuário** | Gerado a partir do nome. O sistema confere se está livre (**Verificando…**) |
+| **Perfil de acesso** | Obrigatório. Veja [Perfis de Acesso](/configuracoes/perfis-de-acesso) |
 
-### Consultando e gerenciando usuários
+**Aba Setores**
 
-Os usuários cadastrados são exibidos em uma tabela com as colunas **Funcionário**, **Função / Registro**, **Acesso (login)** e **Perfil**. A busca funciona por nome, login ou cargo simultaneamente. A lista é paginada em grupos de 10 por página.
+Adicione **ao menos um setor**. Cada setor pode ser marcado como **Principal** ou **Membro**.
 
-A única ação disponível diretamente na lista é **Editar**, que abre o formulário preenchido permitindo alterar qualquer campo — inclusive trocar o perfil de acesso ou redefinir a senha do funcionário.
+> [!NOTE] O formulário não pede senha. O sistema envia ao e-mail do usuário um **link de ativação** para ele criar a própria senha.
 
-> [!NOTE] Ao editar um usuário, o campo **Senha** pode ser deixado em branco — nesse caso, a senha atual é mantida. Preencha apenas quando quiser redefinir o acesso do funcionário.
+> [!IMPORTANT] Obrigatórios: nome, CPF válido, e-mail, perfil e ao menos um setor. Quando algum falta, o painel marca a aba com erro.
+
+> [!NOTE] Salvar pode levar alguns segundos e o botão fica como **Salvando…**. Se a lista não mostrar o novo usuário na hora, recarregue a página.
 
 ---
 
-## 🔗 Como essa tela impacta o restante do sistema
+### Convidar equipe (link de cadastro)
 
-O cadastro de usuários tem impacto direto em praticamente todo o sistema, pois cada ação registrada no CME.OS é **rastreada ao usuário que a executou**.
+Em vez de cadastrar um por um, gere um **link compartilhado** para que os colaboradores se cadastrem sozinhos.
 
-**Rastreabilidade e assinatura de processos** — toda movimentação operacional (entrada no expurgo, conclusão de ciclo, liberação de material, distribuição) registra o nome do usuário responsável. Isso garante a rastreabilidade exigida pelas normas sanitárias e permite identificar quem executou cada etapa do processamento.
+1. Clique em **Convidar equipe**.
+1. Escolha o **Setor de Destino** e o **Perfil de Acesso** (obrigatórios).
+1. Se quiser, ligue **Acesso de Supervisor do Setor**: quem entrar por esse convite verá todos os pedidos e dados do setor.
+1. Informe o **Limite** de usos e a **Validade** em horas (de 1 a 720).
+1. Clique em **Gerar Link de Convite**, copie o link e envie pelo WhatsApp ou e-mail.
 
-**Controle de acesso por perfil** — o perfil atribuído ao usuário determina quais menus e funcionalidades ele consegue visualizar e utilizar. Um **Operador** que tenta acessar a área de configurações ou relatórios será bloqueado automaticamente. Isso evita alterações acidentais em parâmetros críticos por usuários sem autorização.
+> [!CAUTION] O servidor só deixa atribuir um perfil de acesso irrestrito (como o do administrador da plataforma) a quem já tem esse poder. Mesmo assim, prefira perfis operacionais nos convites.
 
-**Lotação por setor** — quando o usuário tem um setor vinculado, o sistema pode pré-selecionar e filtrar informações baseadas nessa lotação, agilizando o trabalho diário e reduzindo erros de seleção.
+---
 
-**Autenticação e sessão** — o login e senha cadastrados aqui são as únicas credenciais de acesso ao sistema. Não existe login social ou integração com outros sistemas — o acesso é exclusivamente pelo CME.OS com as credenciais definidas nesta tela.
+### Importar planilha (CSV)
 
-> [!IMPORTANT] Quando um funcionário sai da instituição ou é transferido, seu acesso deve ser revogado imediatamente pela edição do usuário. Como o sistema não possui uma opção de "desativar usuário" visível na tela, entre em contato com o administrador do sistema para bloquear o acesso quando necessário.
+**Importar planilha** cria vários usuários de uma vez a partir de um arquivo CSV. É preciso ter a capacidade **Importar usuários em lote** no perfil.
+
+1. Cadastre antes os **Setores**. É obrigatório, porque cada usuário precisa estar em um setor.
+1. Os perfis já existem. Cargos que ainda não existem são **criados automaticamente** na importação.
+1. Clique em **Baixar Modelo**, preencha o arquivo e envie com **Selecionar Arquivo** (ou arraste o CSV).
+1. O sistema mostra o relatório: **Importados**, **Falhas** (com o motivo) e **Total** processado.
+
+Cada linha precisa de **nome, e-mail, perfil, setor e crachá numérico**. Os motivos de falha são claros, por exemplo: crachá ausente, **Perfil '...' não encontrado**, **E-mail já está em uso**, **Crachá já cadastrado**.
+
+> [!WARNING] Quem é criado pela importação aparece na lista com **Sem setor**, mesmo com o setor preenchido na planilha. Abra o usuário, vá à aba **Setores** e adicione o setor. Para editar o usuário importado, o painel exige **nome com ao menos 3 letras** e **CPF válido**, então preencha a planilha com o CPF.
+
+---
+
+### Notas Importantes
+
+> [!IMPORTANT] O perfil **System Admin** é da equipe técnica da plataforma. Não atribua a funcionários da instituição.
+
+> [!CAUTION] Quando um colaborador sai da instituição, abra o usuário, vá à aba **Acesso**, desligue **Conta ativa** e confirme **Desativar**. A mudança vale ao clicar em **Salvar**. Usuário inativo não entra no sistema e some do filtro **Ativos**. Na mesma aba ficam **Redefinir senha** e o interruptor **Responsável Técnico (RT) da CME**. Só um colaborador pode ser o RT, e a rubrica dele sai nos laudos oficiais.
+
+> [!NOTE] O login é exclusivo do CME.OS. Não existe login social nem integração com outros sistemas.
+
+---
+
+### Como Essa Tela Impacta o Restante do Sistema
+
+**Rastreabilidade.** Cada movimentação (recebimento no Expurgo, conclusão de ciclo, liberação, distribuição) grava o usuário responsável.
+
+**Identificação por crachá.** Telas de balcão, coleta, troca direta e devolução pedem o crachá de um usuário cadastrado. Crachá inexistente retorna **Usuário não encontrado**.
+
+**Controle de acesso.** O perfil define o menu e as ações de cada pessoa.
+
+**Lotação por setor.** O setor do usuário pré-seleciona e filtra informações no dia a dia.

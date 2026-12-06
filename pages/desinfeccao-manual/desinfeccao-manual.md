@@ -6,7 +6,7 @@ description: Desinfecção Quimica
 
 ### Finalidade da Tela
 
-A Desinfecção Manual é uma etapa obrigatória exclusiva para **materiais respiratórios** que passaram por limpeza manual ou termodesinfectora. A tela gerencia o preparo da solução desinfetante (mistura química), o controle de validade dessa mistura, a imersão dos materiais nos vasilhames e a finalização do ciclo com liberação para o Preparo. Possui duas abas: **Painel Operacional** e **Histórico de Ciclos**.
+A Desinfecção Manual é uma etapa obrigatória exclusiva para **materiais respiratórios** que passaram por **limpeza manual** (ou lavadora comum ou ultrassônica). Respiratório lavado em **termodesinfectora** (ciclo térmico) **não passa** por esta etapa e vai direto para o Preparo. A tela gerencia o preparo da solução desinfetante (mistura química), o controle de validade dessa mistura, a imersão dos materiais nos vasilhames e a finalização do ciclo com liberação para o Preparo. Possui duas abas: **Painel Operacional** e **Histórico de Ciclos**.
 
 ---
 
@@ -24,7 +24,7 @@ A Desinfecção Manual é uma etapa obrigatória exclusiva para **materiais resp
 
 **5. Iniciar Ciclo de Desinfecção** Com itens selecionados e vasilhame com mistura válida, clique em "Iniciar com N itens". O sistema: valida no backend se a mistura está dentro da validade, cria um `CicloDesinfecaoManual`, vincula os itens e atualiza seus status para `EM_DESINFECCAO_MANUAL`, e registra movimentações.
 
-**6. Acompanhar e Finalizar o Ciclo** O card do vasilhame passa a exibir um timer de ciclo (baseado no `tempoCicloDefault` do vasilhame), o nome do operador e a quantidade de volumes. Clique em "Finalizar" quando o processo estiver concluído. Os itens são liberados para `LIMPO_AGUARDANDO_PREPARO` e o contador de ciclos do vasilhame é incrementado.
+**6. Acompanhar e Finalizar o Ciclo** O card do vasilhame passa a exibir um timer de ciclo (baseado no `tempoCicloDefault` do vasilhame), o nome do operador e a quantidade de volumes. Clique em "Finalizar" quando o processo estiver concluído. Na versão 1.4.0 a finalização é **imediata**: não pede confirmação, resultado nem evidência e grava o ciclo como aprovado, com a observação "Finalizado via painel" e o lote `#DESINF-n`. Confira o tempo e a mistura antes de clicar. Os itens são liberados para `LIMPO_AGUARDANDO_PREPARO` e o contador de ciclos do vasilhame é incrementado.
 
 **Aba: Histórico de Ciclos**
 
@@ -62,7 +62,7 @@ Lista os registros de preparo de mistura e de testes químicos feitos nos postos
 
 > [!NOTE] A validação de validade da mistura é feita tanto no frontend (para desabilitar o botão de iniciar ciclo) quanto no backend (para rejeitar a requisição caso a mistura tenha expirado entre o clique e a submissão). Essa dupla validação garante integridade mesmo em cenários de uso concorrente.
 
-> [!IMPORTANT] Somente itens com status `AGUARDANDO_DESINFECCAO` aparecem nesta fila. Esse status é atribuído automaticamente pelo sistema durante a validação de ciclo de lavagem quando o material é da classe **RESPIRATÓRIO** e foi lavado manualmente ou em termodesinfectora. Materiais que não são respiratórios nunca passam por esta tela.
+> [!IMPORTANT] Somente itens com status `AGUARDANDO_DESINFECCAO` aparecem nesta fila. Esse status é atribuído automaticamente pelo sistema durante a validação de ciclo de lavagem quando o material é da classe **RESPIRATÓRIO** e foi lavado manualmente (ou em lavadora comum ou ultrassônica). Se foi lavado em termodesinfectora, o item vai direto para **Limpo aguardando preparo**. Materiais que não são respiratórios nunca passam por esta tela.
 
 > [!CAUTION] Cada vasilhame só pode ter **um ciclo ativo por vez**. Enquanto houver um ciclo em andamento, o botão de iniciar outro ciclo não é exibido. Finalize o ciclo atual antes de iniciar um novo.
 
@@ -70,4 +70,4 @@ Lista os registros de preparo de mistura e de testes químicos feitos nos postos
 
 ### Como Essa Tela Impacta o Restante do Sistema
 
-A Desinfecção Manual é um **passo intermediário obrigatório** para respiratórios entre o Expurgo e o Preparo. Ao iniciar o ciclo, cada item recebe uma `Movimentacao` com `tipoEtapa: "DESINFECCAO_MANUAL"`. Ao finalizar, os itens passam para `LIMPO_AGUARDANDO_PREPARO` e aparecem automaticamente na fila de Preparo. O contador de ciclos do vasilhame é incrementado, permitindo rastreabilidade de quantos processamentos cada recipiente realizou. Todo o histórico fica disponível para auditorias com evidências fotográficas e dados da diluição.
+A Desinfecção Manual é um **passo intermediário obrigatório** para respiratórios **lavados manualmente** entre o Expurgo e o Preparo. Ao iniciar o ciclo, cada item recebe uma `Movimentacao` com `tipoEtapa: "DESINFECCAO_MANUAL"`. Ao finalizar, os itens passam para `LIMPO_AGUARDANDO_PREPARO` e aparecem automaticamente na fila de Preparo. O contador de ciclos do vasilhame é incrementado, permitindo rastreabilidade de quantos processamentos cada recipiente realizou. Todo o histórico fica disponível para auditorias com evidências fotográficas e dados da diluição.

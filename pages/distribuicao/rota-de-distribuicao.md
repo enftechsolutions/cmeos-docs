@@ -20,9 +20,9 @@ Organiza a reposição de materiais estéreis aos setores. A CME monta um **carr
 
 **4. Caixas incompletas.** Se houver caixa marcada como **Incompleta** no carrinho, marque a caixa de ciência antes de iniciar a rota.
 
-**5. Iniciar a rota.** Com ao menos um setor e um material, inicie a rota. Os materiais passam para **em trânsito**.
+**5. Iniciar a rota.** Com ao menos um setor e um material, clique em **Iniciar Rota do Carrinho**. O sistema cria o lote **DIS-AAAAMMDD-NNNN** e os materiais passam para **em trânsito**. Você pode registrar uma observação da rota e fotos (opcionais).
 
-**6. Entregar (aba "2. Carrinho em Rota").** Em cada setor, abra a confirmação e informe o nome ou escaneie o crachá do profissional que recebeu. A entrega é registrada.
+**6. Entregar (aba "2. Carrinho em Rota").** O cartão do lote mostra a saída, o condutor e os cestos **A entregar**. Em cada setor, clique em **Entregar no Setor**, confira os materiais e identifique quem recebeu, **pelo crachá ou digitando nome e matrícula**. Clique em **Confirmar Entrega**. Quando todos os cestos são entregues, a tela volta a **Nenhum carrinho em rota**.
 
 **7. Consultar.** **Histórico** lista as rotas anteriores. **Pendências** mostra o que ainda aguarda reposição. **Coleta** leva à [Rota de Coleta](/limpeza-expurgo/rota-de-coleta).
 
@@ -33,6 +33,10 @@ Organiza a reposição de materiais estéreis aos setores. A CME monta um **carr
 > [!IMPORTANT] Material com validade estéril vencida **não entra** no cesto.
 
 > [!NOTE] Um setor só pode ter **um cesto** por carrinho.
+
+> [!NOTE] Você pode bipar qualquer material estéril do Arsenal no cesto. Ele não precisa ser uma das pendências do setor.
+
+> [!IMPORTANT] **Troca patrimonial na entrega.** Ao confirmar a entrega, o material passa a ser patrimônio do **setor de destino**, e o item sujo equivalente que o setor tinha volta a ser da CME. No [Estoque Setorial](/estoque/estoque-setorial-analise-de-arsenais-e-unidades) o item entregue aparece como **Patrimônio Próprio** do setor, em **Posse**, na etapa **Em Uso Clínico**.
 
 > [!CAUTION] Antes de sair em rota, o sistema exige ao menos um setor com cesto e ao menos um material nos cestos.
 

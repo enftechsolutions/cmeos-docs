@@ -35,6 +35,17 @@ Tela central de gestão patrimonial da CME. Reúne **patrimônio, materiais est�
 
 **8. Transferir materiais.** O botão **Transferir Materiais** abre a janela **Transferência de Estoque** (acesso de gestor). Escolha o **Setor de Origem** (por padrão, a CME) e o **Setor de Destino**. Alterne entre **Por Quantidade** e **Itens Selecionados**. Em **Materiais a Transferir**, escolha os materiais disponíveis (use **Adicionar outro material** para mais linhas) e preencha a **Observação Justificativa**, obrigatória. Confirme em **Confirmar Transferência**. Só itens estéreis prontos podem ser transferidos, e o mesmo material não pode aparecer em duas linhas.
 
+**8b. Registrar baixa definitiva.** O botão **Registrar Baixa** abre **Registrar Baixa Definitiva** (descarte ou saída permanente do patrimônio). Há dois modos:
+
+| Modo | Como funciona |
+| --- | --- |
+| **Por Lote** | Escolha o **Setor proprietário**, a **Localização**, o **material** (filtros Todos, Instrumental, Respiratório, Caixas e Avulso, mais a busca), o **lote** (opcional) e a **quantidade**. A tela mostra o **Saldo de itens disponíveis para baixa** |
+| **Unitário (Scan)** | Bipe ou digite o serial do item |
+
+Em ambos, escolha a **Natureza / Motivo da Baixa** (**Danificado / Quebrado (descarte)**, **Extraviado / Perdido** ou **Retirado / Saída Definitiva**) e escreva a **Justificativa Técnica**, que é obrigatória. O item baixado muda para o status correspondente (por exemplo, **Danificado**) e sai do estoque disponível.
+
+> [!CAUTION] Na versão 1.4.0 o modo **Unitário (Scan)** responde **Item não encontrado** mesmo para um serial que existe. Use o modo **Por Lote** com quantidade 1 enquanto isso não é corrigido.
+
 **9. Exportar.** Gere relatórios em **PDF** ou **CSV** de estoque e de validades.
 
 ---

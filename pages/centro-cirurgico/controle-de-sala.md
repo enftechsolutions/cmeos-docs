@@ -1,6 +1,6 @@
 ---
 title: Controle de Sala
-description: Controle da sessão cirúrgica: preparo, início da cirurgia, urgências, finalização e check-out.
+description: 'Controle da sessão cirúrgica: preparo, início da cirurgia, urgências, finalização e check-out.'
 ---
 ## Centro Cirúrgico: Controle de Sala
 

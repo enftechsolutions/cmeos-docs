@@ -1,6 +1,6 @@
 ---
 title: Salas Iniciadas
-description: Controle intraoperatório do circulante: salas em cirurgia, urgências e finalização.
+description: 'Controle intraoperatório do circulante: salas em cirurgia, urgências e finalização.'
 ---
 ## Centro Cirúrgico: Salas Iniciadas
 

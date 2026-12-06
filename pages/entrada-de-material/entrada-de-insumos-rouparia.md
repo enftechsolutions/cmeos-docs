@@ -98,7 +98,7 @@ Cada linha tem um botão de lixeira para **remover** um item do lote antes da co
 
 ### Passo 6: Finalizar Carga e Enviar ao Preparo
 
-Clique em **"Finalizar Carga e Enviar ao Preparo"**. O sistema processa cada item do lote sequencialmente — para cada tipo, cria os registros físicos no banco e os envia para o Preparo com status `LIMPO_AGUARDANDO_PREPARO`.
+Clique em **"Finalizar Carga e Enviar ao Preparo"**. A mensagem **Todos os itens foram enviados ao Preparo!** confirma o envio. Na versão 1.4.0 a tabela do **Resumo da Carga** continua preenchida depois disso: **não clique de novo em Finalizar**, ou a carga seria registrada duas vezes. Limpe o resumo com **Excluir** em cada linha ou recarregue a página. O sistema processa cada item do lote sequencialmente — para cada tipo, cria os registros físicos no banco e os envia para o Preparo com status `LIMPO_AGUARDANDO_PREPARO`.
 
 Após o processamento bem-sucedido de todos os itens, a tela redireciona automaticamente para **Preparo**, onde os novos itens já estarão disponíveis na fila.
 
