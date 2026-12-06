@@ -93,6 +93,9 @@ Na lista de [Usuários](/configuracoes/usuarios), um usuário recém-criado pode
 | Em **Registrar Baixa Por Lote**, uma quantidade acima do saldo é reduzida ao saldo sem aviso | Confira o **Saldo de Itens Disponíveis para Baixa** antes de confirmar |
 | Em **Despachar Remessa**, o nome do portador não é obrigatório | Informe sempre o portador, para o histórico mostrar quem levou |
 | **Imprimir Romaneio** abre uma janela nova | Libere pop-ups para o CME.OS no navegador |
+| Ao ler o **QR Code de uma máquina** (lavadora ou autoclave), a página da carga pode falhar com "This page couldn't load" | Abra o ciclo pelo menu **Expurgo** ou **Esterilização**. A equipe técnica já tem o registro |
+| A página **Catálogo de Parceiros** (`/catalogo`) mostra fornecedores de exemplo, que não são reais | Ignore a página. Os fornecedores de verdade ficam em **Empresas Externas** |
+| Na **Rota de Distribuição**, o nome de quem recebeu não é obrigatório | Informe sempre o recebedor, para o histórico mostrar quem assinou |
 
 ---
 
